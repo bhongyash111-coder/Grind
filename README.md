@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! -
 |  |
 | ------- |
 | [0150-evaluate-reverse-polish-notation](https://github.com/bhongyash111-coder/DSA_questions/tree/master/0150-evaluate-reverse-polish-notation) |
+| [1922-count-good-numbers](https://github.com/bhongyash111-coder/DSA_questions/tree/master/1922-count-good-numbers) |
 ## Stack
 |  |
 | ------- |
@@ -46,4 +47,8 @@ A collection of LeetCode questions to ace the coding interview! -
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/bhongyash111-coder/DSA_questions/tree/master/0128-longest-consecutive-sequence) |
+## Recursion
+|  |
+| ------- |
+| [1922-count-good-numbers](https://github.com/bhongyash111-coder/DSA_questions/tree/master/1922-count-good-numbers) |
 <!---LeetCode Topics End-->
