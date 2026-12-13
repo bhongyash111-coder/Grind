@@ -50,5 +50,10 @@ A collection of LeetCode questions to ace the coding interview! -
 ## Recursion
 |  |
 | ------- |
+| [0206-reverse-linked-list](https://github.com/bhongyash111-coder/DSA_questions/tree/master/0206-reverse-linked-list) |
 | [1922-count-good-numbers](https://github.com/bhongyash111-coder/DSA_questions/tree/master/1922-count-good-numbers) |
+## Linked List
+|  |
+| ------- |
+| [0206-reverse-linked-list](https://github.com/bhongyash111-coder/DSA_questions/tree/master/0206-reverse-linked-list) |
 <!---LeetCode Topics End-->
