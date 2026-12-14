@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [0128-longest-consecutive-sequence](https://github.com/bhongyash111-coder/DSA_questions/tree/master/0128-longest-consecutive-sequence) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/bhongyash111-coder/DSA_questions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/bhongyash111-coder/DSA_questions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
+| [0287-find-the-duplicate-number](https://github.com/bhongyash111-coder/DSA_questions/tree/master/0287-find-the-duplicate-number) |
 | [0704-binary-search](https://github.com/bhongyash111-coder/DSA_questions/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/bhongyash111-coder/DSA_questions/tree/master/0875-koko-eating-bananas) |
 ## Math
@@ -25,12 +26,14 @@ A collection of LeetCode questions to ace the coding interview! -
 |  |
 | ------- |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/bhongyash111-coder/DSA_questions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
+| [0287-find-the-duplicate-number](https://github.com/bhongyash111-coder/DSA_questions/tree/master/0287-find-the-duplicate-number) |
 | [0704-binary-search](https://github.com/bhongyash111-coder/DSA_questions/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/bhongyash111-coder/DSA_questions/tree/master/0875-koko-eating-bananas) |
 ## Two Pointers
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/bhongyash111-coder/DSA_questions/tree/master/0011-container-with-most-water) |
+| [0287-find-the-duplicate-number](https://github.com/bhongyash111-coder/DSA_questions/tree/master/0287-find-the-duplicate-number) |
 ## Greedy
 |  |
 | ------- |
@@ -56,4 +59,16 @@ A collection of LeetCode questions to ace the coding interview! -
 |  |
 | ------- |
 | [0206-reverse-linked-list](https://github.com/bhongyash111-coder/DSA_questions/tree/master/0206-reverse-linked-list) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/bhongyash111-coder/DSA_questions/tree/master/0287-find-the-duplicate-number) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/bhongyash111-coder/DSA_questions/tree/master/0287-find-the-duplicate-number) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/bhongyash111-coder/DSA_questions/tree/master/0287-find-the-duplicate-number) |
 <!---LeetCode Topics End-->
